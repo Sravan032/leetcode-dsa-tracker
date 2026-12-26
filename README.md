@@ -33,3 +33,23 @@ All problem-solving logs are in the [`/logs/`](logs/) folder.
 
 > _"You don’t have to be great to start, but you have to start to be great."_  
 > Every problem solved takes me one step closer to my goal.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/3842-toggle-light-bulbs) |
+## Hash Table
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/3842-toggle-light-bulbs) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/3842-toggle-light-bulbs) |
+<!---LeetCode Topics End-->
