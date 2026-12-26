@@ -52,4 +52,12 @@ All problem-solving logs are in the [`/logs/`](logs/) folder.
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/3842-toggle-light-bulbs) |
+## Two Pointers
+|  |
+| ------- |
+| [1768-merge-strings-alternately](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/1768-merge-strings-alternately) |
+## String
+|  |
+| ------- |
+| [1768-merge-strings-alternately](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/1768-merge-strings-alternately) |
 <!---LeetCode Topics End-->
