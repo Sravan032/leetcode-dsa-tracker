@@ -39,6 +39,7 @@ All problem-solving logs are in the [`/logs/`](logs/) folder.
 ## Array
 |  |
 | ------- |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [3842-toggle-light-bulbs](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
