@@ -39,6 +39,7 @@ All problem-solving logs are in the [`/logs/`](logs/) folder.
 ## Array
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/0238-product-of-array-except-self) |
 | [0605-can-place-flowers](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/0605-can-place-flowers) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [3842-toggle-light-bulbs](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/3842-toggle-light-bulbs) |
@@ -81,4 +82,8 @@ All problem-solving logs are in the [`/logs/`](logs/) folder.
 |  |
 | ------- |
 | [0605-can-place-flowers](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/0605-can-place-flowers) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
