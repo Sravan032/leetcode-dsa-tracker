@@ -39,6 +39,7 @@ All problem-solving logs are in the [`/logs/`](logs/) folder.
 ## Array
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/0075-sort-colors) |
 | [0238-product-of-array-except-self](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/0238-product-of-array-except-self) |
 | [0605-can-place-flowers](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/0605-can-place-flowers) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -50,6 +51,7 @@ All problem-solving logs are in the [`/logs/`](logs/) folder.
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/0075-sort-colors) |
 | [3842-toggle-light-bulbs](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
@@ -58,6 +60,7 @@ All problem-solving logs are in the [`/logs/`](logs/) folder.
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/0075-sort-colors) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/0345-reverse-vowels-of-a-string) |
 | [1768-merge-strings-alternately](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/1768-merge-strings-alternately) |
 ## String
@@ -86,4 +89,12 @@ All problem-solving logs are in the [`/logs/`](logs/) folder.
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/0238-product-of-array-except-self) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Sravan032/leetcode-dsa-tracker/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
